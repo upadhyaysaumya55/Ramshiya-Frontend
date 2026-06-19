@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 import { useState } from "react";
 
 import { motion } from "framer-motion";
@@ -9,6 +11,9 @@ import { useNavigate } from "react-router-dom";
 import axios from "axios";
 
 function Internship() {
+  useEffect(() => {
+      document.title = "Internship | Ramshiya";
+    }, []);
 
   const navigate = useNavigate();
 
@@ -212,6 +217,7 @@ const handleSubmit = async (e) => {
 };
 
   return (
+
 
     <section className="relative min-h-screen overflow-hidden bg-[#020617] text-white">
 

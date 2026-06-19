@@ -1,10 +1,16 @@
+import { useEffect } from "react";
 import { motion } from "framer-motion";
 import { X } from "lucide-react";
 import { useNavigate } from "react-router-dom";
 import { useState } from "react";
 import axios from "axios";
+import Navbar from "../components/layout/Navbar";
+import Footer from "../components/layout/Footer";
 
 function Contact() {
+  useEffect(() => {
+      document.title = "Contact | Ramshiya";
+    }, []);
 
   const navigate = useNavigate();
 
@@ -127,6 +133,8 @@ function Contact() {
   };
 
   return (
+    <>
+    <Navbar />
 
     <section className="relative min-h-screen overflow-hidden bg-[#020617] text-white">
 
@@ -630,6 +638,8 @@ function Contact() {
       </div>
 
     </section>
+    <Footer/>
+    </>
   );
 }
 

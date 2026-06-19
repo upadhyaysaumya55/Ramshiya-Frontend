@@ -1,10 +1,13 @@
 import { useState } from "react";
 import { useNavigate } from "react-router-dom";
-
+import { useEffect } from "react";
 import ContactsTable from "../components/admin/ContactsTable";
 import InternshipTable from "../components/admin/InternshipTable";
 
 function AdminDashboard() {
+  useEffect(() => {
+    document.title = "Admin | Ramshiya";
+  }, []);
   const navigate = useNavigate();
 
   const [activeTab, setActiveTab] = useState("contacts");

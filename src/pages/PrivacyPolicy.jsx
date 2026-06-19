@@ -1,7 +1,11 @@
+import { useEffect } from "react";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 
 function PrivacyPolicy() {
+  useEffect(() => {
+    document.title = "Privacy Policy | Ramshiya";
+  }, []);
   return (
     <>
       <Navbar />

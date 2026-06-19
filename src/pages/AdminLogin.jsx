@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { useState } from "react";
 
 import axios from "axios";
@@ -7,6 +8,9 @@ import { motion } from "framer-motion";
 import { useNavigate } from "react-router-dom";
 
 function AdminLogin() {
+  useEffect(() => {
+    document.title = "Admin Login | Ramshiya";
+  }, []);
 
   const navigate = useNavigate();
 

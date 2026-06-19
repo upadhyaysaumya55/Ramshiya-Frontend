@@ -1,4 +1,4 @@
-import { Link } from "react-router-dom";
+import { NavLink, Link } from "react-router-dom";
 import { useState } from "react";
 import {
   Menu,
@@ -120,7 +120,7 @@ const Navbar = () => {
 
             {navLinks.map((link) => (
 
-              <Link
+              <NavLink
                 key={link.name}
                 to={link.path}
                 className="
@@ -145,7 +145,7 @@ const Navbar = () => {
                 "
               >
                 {link.name}
-              </Link>
+              </NavLink>
 
             ))}
 
@@ -537,7 +537,7 @@ const Navbar = () => {
 
                       results.map((item, index) => (
 
-                        <Link
+                        <NavLink
                           key={index}
                           to={item.link}
                           onClick={() => {
@@ -581,7 +581,7 @@ const Navbar = () => {
                             {item.description}
                           </p>
 
-                        </Link>
+                        </NavLink>
 
                       ))
 

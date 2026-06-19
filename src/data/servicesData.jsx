@@ -443,4 +443,145 @@ export const services = [
     ],
   },
 
+  {
+  id: 8,
+
+  slug: "custom-software-solutions",
+
+  icon: <FaDesktop />,
+
+  title: "Custom Software Solutions",
+
+  shortDescription:
+    "Enterprise-grade custom software solutions designed to automate business processes, improve operational efficiency, and accelerate digital transformation through scalable web, mobile, cloud, and AI-powered applications.",
+
+  fullDescription:
+    "Ramshiya delivers end-to-end custom software development services tailored to your unique business requirements. From business analysis and UI/UX design to development, deployment, and long-term support, we build secure, scalable, and future-ready software solutions that drive measurable business outcomes.",
+
+  sections: [
+
+    {
+      heading: "Enterprise Software Development",
+
+      content:
+        "We build enterprise-grade software systems that streamline workflows, automate operations, improve collaboration, and enhance productivity across departments. Our solutions are designed for scalability, security, and long-term business growth.",
+    },
+
+    {
+      heading: "Solutions We Build",
+
+      points: [
+        "Custom Web Applications",
+        "Enterprise Portals",
+        "CRM Development",
+        "ERP Systems",
+        "HRMS Platforms",
+        "Inventory Management Systems",
+        "Project Management Software",
+        "E-Commerce Platforms",
+        "Customer Self-Service Portals",
+        "Business Process Automation",
+      ],
+    },
+
+    {
+      heading: "Technology Expertise",
+
+      points: [
+        "React.js",
+        "Node.js",
+        "Python",
+        "Django",
+        "MongoDB",
+        "PostgreSQL",
+        "AWS Cloud",
+        "Microsoft Azure",
+        "Docker",
+        "Kubernetes",
+      ],
+    },
+
+    {
+      heading: "Our Development Process",
+
+      detailedPoints: [
+
+        {
+          title: "1. Discovery & Requirement Analysis",
+
+          description:
+            "Understand business goals, workflows, challenges, and technical requirements.",
+        },
+
+        {
+          title: "2. Solution Architecture",
+
+          description:
+            "Design secure, scalable, and future-ready software architecture.",
+        },
+
+        {
+          title: "3. UI/UX Design",
+
+          description:
+            "Create intuitive user experiences and modern interfaces.",
+        },
+
+        {
+          title: "4. Agile Development",
+
+          description:
+            "Develop software using agile methodologies and iterative releases.",
+        },
+
+        {
+          title: "5. Quality Assurance",
+
+          description:
+            "Comprehensive testing for performance, security, and reliability.",
+        },
+
+        {
+          title: "6. Deployment & Support",
+
+          description:
+            "Production deployment, monitoring, optimization, and ongoing support.",
+        },
+
+      ],
+    },
+
+    {
+      heading: "Why Choose Ramshiya",
+
+      points: [
+        "Business-first approach",
+        "Enterprise-grade security",
+        "Scalable architecture",
+        "Cloud-native solutions",
+        "AI-powered automation",
+        "Dedicated support team",
+      ],
+    },
+
+    {
+      heading: "Business Impact",
+
+      content:
+        "Our custom software solutions help organizations reduce manual effort, improve operational efficiency, increase productivity, enhance customer experience, and accelerate digital transformation initiatives.",
+    },
+
+  ],
+
+  highlights: [
+    "Custom Web Applications",
+    "CRM & ERP Development",
+    "Cloud Solutions",
+    "AI Integration",
+    "Business Automation",
+    "Enterprise Software",
+  ],
+  
+}
+
 ];

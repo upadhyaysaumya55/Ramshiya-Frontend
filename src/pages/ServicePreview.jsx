@@ -1,8 +1,10 @@
+import { useEffect } from "react";
 import { useParams } from "react-router-dom";
 import { services } from "../data/servicesData.jsx";
 import Navbar from "../components/layout/Navbar";
 import Footer from "../components/layout/Footer";
 import { motion } from "framer-motion";
+import { Helmet } from "react-helmet-async";
 
 const ServicePreview = () => {
 
@@ -11,6 +13,18 @@ const ServicePreview = () => {
   const service = services.find(
     (item) => item.slug === slug
   );
+  
+  useEffect(() => {
+
+  if (service) {
+
+    document.title =
+      `${service.title} | Ramshiya Technologies`;
+
+  }
+
+}, [service]);
+
 
   if (!service) {
     return (
@@ -32,6 +46,32 @@ const ServicePreview = () => {
 
   return (
     <>
+    <Helmet>
+
+    <title>
+      {service.title} | Ramshiya Technologies
+    </title>
+
+    <meta
+      name="description"
+      content={
+        service.shortDescription
+      }
+    />
+
+    <meta
+      name="keywords"
+      content={
+        `${service.title},
+        Ramshiya Technologies,
+        IT Services,
+        Software Development,
+        Cloud Solutions,
+        AI Solutions`
+      }
+    />
+
+  </Helmet>
       <Navbar />
 
       <section className="

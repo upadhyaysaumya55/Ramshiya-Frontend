@@ -1,3 +1,5 @@
+import { useEffect } from "react";
+
 import { motion } from "framer-motion";
 
 import { Briefcase } from "lucide-react";
@@ -8,7 +10,14 @@ import { ArrowRight } from "lucide-react";
 
 import { useNavigate } from "react-router-dom";
 
+import Navbar from "../components/layout/Navbar";
+
+import Footer from "../components/layout/Footer";
+
 function Career() {
+  useEffect(() => {
+      document.title = "Careers | Ramshiya";
+    }, []);
 
   const navigate = useNavigate();
 
@@ -19,6 +28,8 @@ function Career() {
   const jobs = [];
 
   return (
+    <>
+    <Navbar />
 
     <section className="relative min-h-screen overflow-hidden bg-[#020617] text-white">
 
@@ -471,6 +482,8 @@ function Career() {
       </div>
 
     </section>
+    <Footer />
+  </>
   );
 }
 
